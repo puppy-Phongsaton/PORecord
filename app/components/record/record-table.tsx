@@ -2,8 +2,8 @@
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { LoadingSpinner } from "../dashboard/loading-spinner";
-import { RecordIcon } from "./record-icons";
-import { POColumnDef, POColumnKey, PORecordItem } from "@/app/lib/po-record-schema";
+import { RecordIcon } from "./icons";
+import { POColumnDef, POColumnKey, PORecordItem } from "./types";
 
 const ROW_HEIGHT = 41;
 const OVERSCAN = 12;

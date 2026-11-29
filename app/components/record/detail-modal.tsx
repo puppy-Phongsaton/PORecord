@@ -9,13 +9,12 @@ import {
   POColumnKey,
   PORecordFields,
   PORecordItem,
+  RecordModalMode,
   SAMPLE_EXCEL_RECORD,
   createEmptyPORecordFields,
-} from "@/app/lib/po-record-schema";
+} from "./types";
 
-export type RecordModalMode = "create" | "edit" | "view";
-
-interface RecordFormModalProps {
+interface DetailModalProps {
   mode: RecordModalMode;
   initialRecord?: PORecordItem | null;
   saving: boolean;
@@ -24,14 +23,14 @@ interface RecordFormModalProps {
   onSwitchToEdit?: () => void;
 }
 
-export function RecordFormModal({
+export function DetailModal({
   mode,
   initialRecord,
   saving,
   onClose,
   onSave,
   onSwitchToEdit,
-}: RecordFormModalProps) {
+}: DetailModalProps) {
   const today = new Date().toISOString().slice(0, 10);
 
   const [fields, setFields] = useState<PORecordFields>(() => {
